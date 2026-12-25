@@ -9,6 +9,8 @@ Black writes a list of moves before the game, White plays anything, and the list
 
 The full text, with proofs, limits and contributions, is in **[NOTE.md](NOTE.md)**. Earlier work: [PRIOR_WORK.md](PRIOR_WORK.md). Preprint: [alphaXiv 2612.four-knight-raids](https://www.alphaxiv.org/abs/2612.four-knight-raids). Archived version 1.0.0: [10.5281/zenodo.25575197](https://doi.org/10.5281/zenodo.25575197). Not peer reviewed.
 
+Lean theorems registered with Palomar on 24 December 2026: [PALOMAR-2026-12-24-000311](https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000311&version=1) (four theorems, commit `bec4c77`). Registration is a mechanical check of the proofs; it is not a peer review.
+
 ## Lean
 
 ```
